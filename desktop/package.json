@@ -1,6 +1,6 @@
 {
   "name": "pes-editor-cam-desktop",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "description": "PES Editor CAM PSP - Windows (Electron)",
   "main": "main.js",
   "author": "FreeToPes",
