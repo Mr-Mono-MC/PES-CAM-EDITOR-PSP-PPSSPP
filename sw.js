@@ -1,6 +1,6 @@
 /* Service worker: la app funciona sin conexión después de la primera carga.
    Cuando publiques una versión nueva, cambia el número de VERSION. */
-const VERSION = 'pescam-v1.4-android-3';
+const VERSION = 'pescam-v1.4-android-4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
