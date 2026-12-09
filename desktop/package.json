@@ -1,0 +1,23 @@
+{
+  "name": "pes-editor-cam-desktop",
+  "version": "1.4.0",
+  "description": "PES Editor CAM PSP - Windows (Electron)",
+  "main": "main.js",
+  "author": "FreeToPes",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "electron": "33.2.0",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.pes.editorcam.desktop",
+    "productName": "PES Editor CAM PSP",
+    "files": ["main.js", "index.html", "icon.png"],
+    "win": {
+      "target": "portable",
+      "icon": "icon.png",
+      "artifactName": "PES-EDITOR-CAM_v${version}_Windows.exe"
+    }
+  }
+}

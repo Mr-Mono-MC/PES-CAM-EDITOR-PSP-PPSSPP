@@ -1,0 +1,13 @@
+{
+  "name": "pes-editor-cam",
+  "version": "1.4.0",
+  "private": true,
+  "description": "PES Editor CAM PSP",
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0"
+  }
+}

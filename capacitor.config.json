@@ -1,0 +1,7 @@
+{
+  "appId": "com.pes.editorcam",
+  "appName": "PES Editor CAM PSP",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
