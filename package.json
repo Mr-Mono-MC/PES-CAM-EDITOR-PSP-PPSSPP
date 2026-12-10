@@ -1,6 +1,6 @@
 {
   "name": "pes-editor-cam",
-  "version": "1.4.5",
+  "version": "1.4.4",
   "private": true,
   "description": "PES Editor CAM PSP",
   "dependencies": {

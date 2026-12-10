@@ -13,6 +13,7 @@ Editor de cámaras para **PES 2014 (PSP)**, disponible para **Android (APK)** y 
 - [Qué hace](#qué-hace)
 - [Versiones compatibles](#versiones-compatibles)
 - [Cómo usarlo](#cómo-usarlo)
+- [Recorrido por la interfaz](#recorrido-por-la-interfaz)
 - [Guía de los ajustes](#guía-de-los-ajustes)
 - [Exportar un pack](#exportar-un-pack)
 - [Imágenes de vista previa](#imágenes-de-vista-previa)
@@ -60,7 +61,7 @@ Esta versión (`solo PES 2014`) reconoce estas ediciones del juego:
 
 Si abres un archivo que no es PES 2014, la herramienta lo avisa y no permite guardar ni exportar. Si la coincidencia es dudosa, puedes elegir la versión manualmente en el selector de la cabecera.
 
-La pantalla **Configuración ⚙** incluye una sección de *Ajustes experimentales* protegida, que habilita versiones adicionales del juego (PES 5 a PES 14). Se desbloquea con una contraseña que gestiona la comunidad.
+La pantalla **Ajustes** (menú ☰) incluye una sección de *Ajustes experimentales* protegida, que habilita versiones adicionales del juego (PES 5 a PES 14). Se desbloquea con una contraseña que gestiona la comunidad.
 
 ---
 
@@ -68,9 +69,95 @@ La pantalla **Configuración ⚙** incluye una sección de *Ajustes experimental
 
 1. **Abre la herramienta**: instala la APK en Android, ejecuta el `.exe` en Windows, o abre `index.html` en tu navegador.
 2. Pulsa **Abrir EBOOT** y selecciona el archivo de tu juego. Verás en la barra de estado la versión reconocida.
-3. En la pestaña **Cámaras predefinidas**, ajusta ángulo, zoom y demás opciones. La imagen de la derecha muestra una vista previa de esa combinación.
+3. En la pestaña **Cámaras predefinidas**, ajusta ángulo, zoom y demás opciones. La imagen de arriba muestra una vista previa de esa combinación.
 4. Pulsa **Guardar como…** para descargar el EBOOT modificado, o ve a **Exportar pack** para generar varias variantes a la vez.
 5. Sustituye el EBOOT del juego por el generado (en PPSSPP o en tu consola). **Haz siempre una copia del original antes.**
+
+---
+
+## Recorrido por la interfaz
+
+Un vistazo rápido a cada apartado de la app (capturas desde Android; en Windows y en el navegador es igual).
+
+<p align="center"><img src="docs/img/01-pantalla-principal.jpg" width="300"></p>
+
+### 1. Cabecera
+
+<img src="docs/img/02-cabecera.jpg" width="360">
+
+- **☰ Menú**: abre el panel lateral con Ajustes, Acerca de, Ver registros e Información de la versión.
+- **Abrir EBOOT**, **Guardar como…** y **Restaurar original**: abrir tu archivo, guardar el modificado y devolverlo a sus valores de fábrica.
+- **Selector de versión**: elige a mano la edición del juego si el reconocimiento automático no acierta.
+- La barra de debajo indica la versión reconocida y el archivo abierto.
+
+### 2. Pestañas
+
+<img src="docs/img/03-pestanas.jpg" width="360">
+
+- **Cámaras predefinidas**: ajustas una sola cámara y guardas un EBOOT.
+- **Exportar pack**: generas muchas variantes de una sola vez.
+
+### 3. Vista previa y cámara
+
+<img src="docs/img/04-vista-previa-camara.jpg" width="360">
+
+- La **vista previa** va arriba para verla mientras mueves los controles. Con **Cambiar imagen de vista previa** y **Quitar** usas tu propia imagen; el texto de al lado indica si es la original o la tuya.
+- **Ángulo**, **Zoom** y **Balón**: los tres controles principales de la cámara.
+
+### 4. Ajustes de la cámara
+
+<img src="docs/img/05-ajustes-camara.jpg" width="360">
+
+- **Tamaño del balón según zoom** y **Corregir gradas / clipping**: interruptores que adaptan el balón al zoom y evitan que las gradas se corten.
+- **LOD**: nivel de detalle a distancia.
+- **Pantalla**: formato de pantalla, con atajos de **5:4** a **32:9** (16:9 es el original).
+- **Cámara libre detrás de la portería**: activa una cámara más libre en esa zona.
+
+### 5. Tipo de ángulo y de movimiento
+
+<img src="docs/img/06-tipo-angulo-movimiento.jpg" width="360">
+
+- **Tipo de ángulo**: *Estático*, *Dinámico Full* o *Ambos*.
+- **Tipo de movimiento**: aparece con el modo dinámico (*Dinámico UP*, *Dinámico Down* o *Ambos*).
+- El texto de abajo recuerda que los tipos de cámara que elijas aquí se activan luego en el menú de exportar.
+
+### 6. Exportar pack
+
+<img src="docs/img/07-exportar-variantes.jpg" width="360">
+
+La tabla de **variantes estáticas** cruza zooms (filas) y ángulos (columnas). Marca las casillas que quieras o toca una cabecera para marcar una fila o columna entera.
+
+<img src="docs/img/08-exportar-opciones.jpg" width="360">
+
+- **Todo**, **Nada** y **Pack clásico**: atajos de selección.
+- Nombre del EBOOT, nombre del ZIP o carpeta y **formato de exportación**.
+- Opciones para incluir la imagen de vista previa en cada carpeta o también sueltas.
+- **Generar** crea el pack y muestra el progreso (por ejemplo, *Escribiendo 13/92*).
+
+<img src="docs/img/09-exportar-resultado.jpg" width="360">
+
+Al terminar se indica el formato, el número de variantes, el tamaño y dónde quedó guardado el archivo (en Android, `Documentos/PES_CAM`).
+
+### 7. Menú lateral
+
+<img src="docs/img/10-menu-lateral.jpg" width="360">
+
+- **Ajustes**: apariencia, imágenes de vista previa y ajustes experimentales.
+- **Acerca de**: créditos y enlaces de la comunidad.
+- **Ver registros**: historial de avisos y errores, con el número de mensajes.
+- **Información de la versión**: versión de la app, plataforma, fecha de actualización y ediciones del juego compatibles.
+
+### 8. Ajustes y apariencia
+
+<table><tr>
+<td><img src="docs/img/11-ajustes-oscuro.jpg" width="300"></td>
+<td><img src="docs/img/12-ajustes-claro.jpg" width="300"></td>
+</tr></table>
+
+- **Modo oscuro / Modo claro**: cambia el tema de toda la interfaz.
+- **Tamaño del texto** y **Tamaño de los iconos**: del 70 % al 140 %. En Android empiezan en 85 %; la interfaz se adapta al instante y la elección se recuerda.
+- **Restablecer apariencia**: vuelve a los valores por defecto.
+- Debajo: gestión de **imágenes de vista previa** y los **ajustes experimentales** protegidos.
 
 ---
 
@@ -82,7 +169,6 @@ La pantalla **Configuración ⚙** incluye una sección de *Ajustes experimental
 |---|---|
 | **Ángulo** | Elige entre *Ángulo 1*, *2*, *3 (defecto)*, *4*, *5* y *Vista desde arriba*. |
 | **Zoom** | Desliza entre valores predefinidos: 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1300 y 1430 (**Normal**, el valor original). |
-| **Zoom manual** | Escribe un valor entre **200 y 1430** para añadir uno propio. |
 | **Balón** | Escala el tamaño del balón entre 50 % y 200 %. En 100 % queda en automático. |
 
 ### Ajustes
@@ -95,7 +181,7 @@ La pantalla **Configuración ⚙** incluye una sección de *Ajustes experimental
 | **Restaurar proyección original** | Solo aparece si el archivo tiene la proyección modificada por un parche; permite devolverla a su valor original. |
 | **Pantalla** | Cambia el formato de pantalla (ancho 480 × alto variable). Incluye marcas y atajos de relación de aspecto, de **5:4** a **32:9**; el valor por defecto es **16:9**. |
 | **Cámara libre detrás de la portería** | Activa una cámara más libre al jugar detrás de la portería (si el código no se encuentra en el archivo, se omite y se registra). |
-| **Tipo de ángulo** | **Estático**: la cámara mantiene un ángulo fijo. **Dinámico**: usa variantes con movimiento. |
+| **Tipo de ángulo** | **Estático**: la cámara se mantiene siempre en un ángulo fijo. **Dinámico Full**: exporta solo cámaras con movimientos dinámicos. **Ambos**: incluye las dos. |
 | **Tipo de movimiento** | Para el modo dinámico: **Dinámico UP**, **Dinámico Down** o **Ambos**. |
 
 > Con **Ambos**, *Guardar como…* guarda una sola variante (la estática o la UP). Usa **Exportar pack** para incluir también las demás.
@@ -146,7 +232,7 @@ Los nombres siguen el patrón `Zoom <valor> <ángulo>` y `Normal - <ángulo>`; l
 La herramienta incluye imágenes de vista previa para muchas combinaciones. Si falta alguna, o prefieres las tuyas:
 
 - **Cambiar imagen de vista previa** y **Quitar** actúan sobre la combinación seleccionada.
-- En **Configuración ⚙** puedes **Importar varias por nombre…**, **Descartar mis cambios de imágenes** y **Guardar HTML con mis imágenes**, que descarga una copia de la herramienta con tus imágenes incrustadas para compartirla.
+- En **Ajustes** (menú ☰) puedes **Importar varias por nombre…**, **Descartar mis cambios de imágenes** y **Guardar HTML con mis imágenes**, que descarga una copia de la herramienta con tus imágenes incrustadas para compartirla.
 - Tus imágenes se guardan en el almacenamiento del propio navegador (IndexedDB). No se comparten entre navegadores o dispositivos distintos.
 
 ---
@@ -161,7 +247,7 @@ Algunas variantes de **formato de pantalla** aplicadas como instrucción no se p
 
 ## Registros y mensajes
 
-El botón **Ver registros** abre un historial con avisos, errores e información (versión reconocida, ajustes omitidos, resultado de la exportación, etc.). Desde ahí puedes **Copiar** o **Limpiar**. Si algo no funciona, copiar el registro es lo más útil para reportar el problema.
+La opción **Ver registros** del menú ☰ abre un historial con avisos, errores e información (versión reconocida, ajustes omitidos, resultado de la exportación, etc.). Desde ahí puedes **Copiar** o **Limpiar**. Si algo no funciona, copiar el registro es lo más útil para reportar el problema.
 
 ---
 
